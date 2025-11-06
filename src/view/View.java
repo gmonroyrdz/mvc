@@ -1,9 +1,7 @@
 package view;
 
-import java.awt.Component;
-
 import model.Model;
-import patterns.UpdateStrategy;
+import patterns.*;
 
 public class View  extends Component implements Observer{
     private Model model;

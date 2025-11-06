@@ -1,6 +1,7 @@
 package patterns;
 
 import model.Model;
+import view.View;
 
 public class PartialRenderStrategy implements UpdateStrategy{
 
